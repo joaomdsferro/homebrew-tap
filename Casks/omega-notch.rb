@@ -1,6 +1,6 @@
 cask "omega-notch" do
-  version "0.0.9"
-  sha256 "3db5849a32df39a813cd75c407294b7c1aefd719bf157f4bc693df040b100b5f"
+  version "0.0.10"
+  sha256 "373f7780d5b645d1981fb810779f587995e4b5019bb61cfa0b35edd032f6e3d2"
 
   url "https://github.com/joaomdsferro/omega-notch/releases/download/v#{version}/omega-notch-#{version}-macos-universal.dmg"
   name "Omega Notch"
